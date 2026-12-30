@@ -19,4 +19,4 @@ It watches BTCUSDT, ETHUSDT, SOLUSDT and XRPUSDT.
 
 Set `BINANCE_API_SECRET` as an environment variable before running it.
 
-This bot trades real money. It's a personal project and not financial advice.
+It isn't running at the moment. It's a personal project and not financial advice.
